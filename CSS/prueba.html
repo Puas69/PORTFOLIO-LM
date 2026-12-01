@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba</title>
+    <style>
+        p::first-letter{
+        font-size: 2.5em;
+        font-weight: bold;
+        color: blue;
+        }
+        .rojo{
+            color:red;
+        }
+        .negrita{
+            color: black;
+            font-weight: bold;
+        }
+        a:hover{
+            background-color: burlywood;
+            text-decoration: overline;
+        }
+        a:visited{
+            background-image: url(https://picsum.photos/id/237/200/300);
+        }
+        input:focus{
+            border: 5px solid blue;
+            outline: none;
+        }
+        li.menu{
+            display: inline-block;
+            background-color: black;
+
+        }
+        .h1-link{
+            font-family:'Dosis',sans-serif;
+        }
+        ul.barra-navegacion{
+            list-style-type: none;
+            margin: 0;padding: 0;
+            background-image: url(https://picsum.photos/id/237/200/300);
+        }
+    </style>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Dosis:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+
+        <nav>
+            <ul>
+                <li class="menu"><a href="marca.com">Enlace1</a></li>
+                <li class="menu"><a href="imagenes.html">Enlace2</a></li>
+                <li class="menu"><a href="segundo.html">Enlace3</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <h1 class="h1-link">ESTO ES EL TITULO</h1>
+
+    <form action="" method="post" enctype="multipart/form-data">
+    <label for="fecha">Fecha</label>
+    <input type="date" name="fecha" id="fecha">
+    <label for="correo">Correo:</label>
+    <input type="email" name="correo" id="correo">
+    </form>
+
+    <p class="rojo negrita">Hola</p>
+    <a href="https://xataka.com">xataka</a>
+
+    <ul class="barra-navegacion">
+        <li>Hola</li>
+        <li>Hola</li>
+        <li>Hola</li>
+        <li>Hola</li>
+    </ul>
+
+
+    <div style="height: 200px;border: 1px solid black;">
+        <div style="height: 50vh;border: 1px solid red;"></div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        .productos{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5em;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .producto{
+            flex: 1 1 250px;
+            max-width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px  rgba(0, 0, 0, 1);
+
+        }
+        .producto img{
+            width: 100%; 
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .producto .precio{
+            font-weight: bold;
+            color: #2c7a7b;
+        }
+        .producto button{
+            margin-top: auto;
+            padding: .5em 1em;
+            border: none;
+            background: #2c7a7b;
+            color: #fff;
+            border-radius: 6px;
+            cursor: pointer;        
+        }
+    </style>
+</head>
+<body>
+    <h1>Nuestra Tienda</h1>
+    <section>
+        <h2>Nuestros Productos</h2>
+        <div class="productos">
+            <article class="producto">
+                <img src="https://picsum.photos/200/300?grayscale" alt="Morsas">
+                <h3>Teclado Mecánico</h3>
+                <p class="precio">49,99€</p>
+                <button>comprar</button>
+            </article>
+            <article class="producto">
+                <img src="https://picsum.photos/id/237/200/300" alt="Morsas">
+                <h3>Ratón</h3>
+                <p class="precio">50,09€</p>
+                <button>comprar</button>
+            </article>
+            <article class="producto">
+                <img src="https://picsum.photos/seed/picsum/200/300" alt="Morsas">
+                <h3>Pantalla</h3>
+                <p class="precio">100,99€</p>
+                <button>comprar</button>
+            </article>
+        </div>
+    </section>
+</body>
+</html>
